@@ -1,0 +1,30 @@
+{
+  "base_url": "https://example-chatbot-platform.local/application/detail/{bot_id}/templates/builder/",
+  "ids_file": "../project_ids_remote.txt",
+  "start_delay_seconds": 5,
+  "wait_after_url_seconds": 15,
+  "wait_after_publish_click_seconds": 3,
+  "wait_after_confirm_seconds": 6,
+  "focus_click": {
+    "enabled": false,
+    "x": 100,
+    "y": 100
+  },
+  "publish_image": {
+    "enabled": false,
+    "path": "assets/publish_icon.png",
+    "confidence": 0.85,
+    "search_attempts": 8,
+    "search_interval_seconds": 0.5
+  },
+  "publish_click": {
+    "x": 44,
+    "y": 492
+  },
+  "confirm_click": {
+    "enabled": false,
+    "x": 960,
+    "y": 620
+  },
+  "dry_run": false
+}

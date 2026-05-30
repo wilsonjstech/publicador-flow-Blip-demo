@@ -1,0 +1,4 @@
+# Remote screen mode examples
+demo-bot-remote-1
+demo-bot-remote-2
+

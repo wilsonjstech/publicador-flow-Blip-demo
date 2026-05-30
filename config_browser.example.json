@@ -1,0 +1,38 @@
+{
+  "base_url": "https://example-chatbot-platform.local/application/detail/{bot_id}/templates/builder/",
+  "ids_file": "../project_ids_browser.txt",
+  "headless": false,
+  "slow_mo_ms": 120,
+  "timeout_ms": 45000,
+  "wait_after_open_ms": 15000,
+  "popup_wait_seconds": 10,
+  "inspect_wait_seconds": 0,
+  "wait_after_publish_ms": 8000,
+  "stop_on_error": false,
+  "dry_run": true,
+  "fallback_publish_xy": {
+    "enabled": false,
+    "x": 43,
+    "y": 438
+  },
+  "publish_selectors": [
+    "button[data-action='publish']",
+    "custom-button[ng-click*='publish']",
+    "custom-button[icon*='publish']",
+    "[aria-label*='publish']"
+  ],
+  "publish_triggers": [
+    "Publish flow",
+    "Publish",
+    "Publicar fluxo",
+    "Publicar"
+  ],
+  "confirm_triggers": [
+    "Confirm",
+    "Yes",
+    "OK",
+    "Publish",
+    "Confirmar",
+    "Sim"
+  ]
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local browser/session data
+src/.browser_profile/
+
+# Runtime files
+logs/
+src/logs/
+*.log
+src/local_settings.json
+
+# Real bot/project lists
+project_ids_remote.txt
+project_ids_browser.txt
